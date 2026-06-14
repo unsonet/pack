@@ -1,0 +1,22 @@
+{
+  "name": "@unsonet/pack",
+  "version": "0.1.0",
+  "type": "commonjs",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "dependencies": {
+    "tslib": "^2.3.0",
+    "@unsonet/js-utils": "workspace:*",
+    "@unsonet/nodejs-utils": "workspace:*",
+    "@unsonet/ignore-patterns": "workspace:*"
+
+  },
+  "bin": {
+    "pack": "./src/bin/pack.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "package.json"
+  ]
+}
